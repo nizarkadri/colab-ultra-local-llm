@@ -1,6 +1,6 @@
 # colab-ultra-local-llm
 
-Run private, OpenAI-compatible open-weight LLMs (up to 96 GB VRAM on **NVIDIA RTX PRO 6000 Blackwell** G4, H100 80 GB, or A100 80 GB) on **Google Colab** using the monthly compute units bundled with **Google AI Ultra** — with two-stage Google Drive → NVMe caching, cached CUDA binaries, and end-to-end encrypted SSH port-forwarding straight to `http://127.0.0.1:8000/v1` (zero `ngrok` or public tunnels).
+Run private, OpenAI-compatible open-weight LLMs — including **standard, abliterated, and uncensored** checkpoints up to 96 GB VRAM on **NVIDIA RTX PRO 6000 Blackwell** G4, H100 80 GB, or A100 80 GB — on **Google Colab** using the monthly compute units bundled with **Google AI Ultra**, with two-stage Google Drive → NVMe caching, cached CUDA binaries, and end-to-end encrypted SSH port-forwarding straight to `http://127.0.0.1:8000/v1` (zero `ngrok` or public tunnels).
 
 Companion repository for the 3-part engineering series on **nizarsway.com**:
 1. [Part 1 — You're Paying for a 96 GB Blackwell GPU Inside Google AI Ultra (And Almost Nobody Uses It)](https://nizarsway.com/blog/gemini-ultra-free-96gb-gpu-local-llms)
